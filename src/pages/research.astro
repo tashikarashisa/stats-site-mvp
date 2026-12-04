@@ -481,6 +481,60 @@ const entries: L6Entry[] = ([
 			},
 		],
 	},
+	{
+		episode: 13,
+		slug: 'fx-risk',
+		topic: '為替リスク・国際分散・PPP・ヘッジ戦略',
+		heading: '為替の実証研究と現代資産配分',
+		intro:
+			'1983 Meese-Rogoff「為替は random walk を超えられない」から、1991 French-Poterba の home bias、2002 Taylor の PPP 長期回帰、2010 Campbell の global currency hedging まで。日本の投資家が新 NISA で S&P500 を買うときの、為替リスクの数学と実務。',
+		refs: [
+			{
+				cite: 'Meese & Rogoff (1983) "Empirical Exchange Rate Models of the Seventies" (JIE)',
+				note: '為替研究の金字塔。あらゆる構造モデルは random walk を予測精度で超えられないことを実証。40 年経っても覆されていない。',
+			},
+			{
+				cite: 'Fama (1984) "Forward and Spot Exchange Rates" (JME)',
+				note: 'Forward rate puzzle ─ forward レートが系統的に反対方向にバイアスする現象。UIP 違反の古典。',
+			},
+			{
+				cite: 'Solnik & Noetzlin (1982) "Optimal International Asset Allocation" (JPM)',
+				note: '国際分散の最適化フレームワーク。株式のみならず為替ヘッジ比率も含めた同時最適化を初めて体系化。',
+			},
+			{
+				cite: 'Perold & Schulman (1988) "The Free Lunch in Currency Hedging" (FAJ)',
+				note: '為替ヘッジはリスクを減らすが期待リターンを損なわない、という古典的主張。後の研究で部分的に修正される。',
+			},
+			{
+				cite: 'French & Poterba (1991) "Investor Diversification and International Equity Markets" (AER)',
+				note: 'Home bias ─ 各国投資家が自国株に過度に集中する現象。日本の投資家の 90% 日本株保有は理論最適値から大きく乖離。',
+			},
+			{
+				cite: 'Engel (1996) "The Forward Discount Anomaly and the Risk Premium" (JEF)',
+				note: 'UIP 違反（Uncovered Interest Parity）のサーベイ論文。forward puzzle の原因候補を体系化。',
+			},
+			{
+				cite: 'Taylor (2002) "A Century of Purchasing-Power Parity" (REStat)',
+				note: '20 ヶ国 100 年の為替データで PPP への長期回帰を実証。半減期 3-5 年。「短期ランダム、長期 PPP」の学術基礎。',
+			},
+			{
+				cite: 'Brunnermeier, Nagel & Pedersen (2008) "Carry Trades and Currency Crashes" (NBER Macro Annual)',
+				note: 'キャリートレードの収益と、まれなクラッシュ時の大損失の非対称リターン分布を実証。レバレッジ × ボラティリティの罠。',
+			},
+			{
+				cite: 'Campbell, Serfaty-de Medeiros & Viceira (2010) "Global Currency Hedging" (JF)',
+				note: 'グローバル株式ポートフォリオの最適ヘッジ比率研究。米ドル・円は safe haven 性があり部分オープンが合理的、という結論。',
+			},
+			{
+				cite: 'Du, Tepper & Verdelhan (2018) "Deviations from Covered Interest Rate Parity" (JF)',
+				note: '2008 金融危機後の CIP 違反（cross-currency basis）の実証。ドル調達プレミアムがヘッジコストを押し上げる構造。',
+			},
+			{
+				cite: 'Siegel (2014) Stocks for the Long Run (5th ed.)',
+				note: '長期株式投資の決定版。為替の章では、長期保有では為替影響は平均化されるが、取り崩しタイミングでは為替リスクに注意、と整理。',
+			},
+		],
+	},
 ] as L6Entry[]).sort((a, b) => a.episode - b.episode);
 ---
 
