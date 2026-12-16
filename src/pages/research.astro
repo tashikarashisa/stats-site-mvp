@@ -577,6 +577,52 @@ const entries: L6Entry[] = ([
 			},
 		],
 	},
+	{
+		episode: 15,
+		slug: 'life-insurance',
+		topic: '生命保険の最適需要理論・Life Insurance Puzzle',
+		heading: '生命保険の経済学と実務',
+		intro:
+			'1965 Yaari の不確実寿命下の最適需要理論から、1981 Kotlikoff-Spivak の家族内保険、2011 Life Insurance Puzzle まで。日本の 9 割加入率は理論から見て過剰か、必要保障額の計算、相続税非課税枠、までを学術研究で裏付け。',
+		refs: [
+			{
+				cite: 'Yaari (1965) "Uncertain Lifetime, Life Insurance, and the Theory of the Consumer" (REStud)',
+				note: '不確実寿命下での生命保険の最適需要を定式化した金字塔。扶養家族がいる家計は保険を保有、いない家計は不要、終身年金と対称、と結論。',
+			},
+			{
+				cite: 'Fischer (1973) "A Life Cycle Model of Life Insurance Purchases" (IER)',
+				note: 'ライフサイクル仮説を生命保険に拡張。年齢・資産・家族構成で最適保険金額が決まる動学モデル。',
+			},
+			{
+				cite: 'Kotlikoff & Spivak (1981) "The Family as an Incomplete Annuities Market" (JPE)',
+				note: '家族内の相互扶助（配偶者間の資産融通）が保険市場の代替になることを示した。日本の夫婦保険の理論的裏付け。',
+			},
+			{
+				cite: 'Zietz (2003) "An Examination of the Demand for Life Insurance" (RMIR)',
+				note: '生命保険需要研究のサーベイ論文。所得、教育、家族構成、保険料感度などの決定要因を体系化。',
+			},
+			{
+				cite: 'Brown & Goolsbee (2002) "Does the Internet Make Markets More Competitive?" (JPE)',
+				note: 'ネット生保の価格競争効果を実証。情報の対称性向上で保険料が平均 8-15% 下がった。',
+			},
+			{
+				cite: 'Inkmann, Lopes & Michaelides (2011) "How Deep is the Annuity Market Participation Puzzle?" (RFS)',
+				note: '英国データで生命保険と終身年金の加入パズルを同時分析。理論最適値と実際加入の乖離を実証。',
+			},
+			{
+				cite: 'Hubener, Maurer & Rogalla (2014) "Optimal Portfolio Choice with Annuities and Life Insurance for Retired Couples" (ROF)',
+				note: '退職期の夫婦の最適資産配分（年金・生命保険・投資）を動的モデルで計算。配偶者間の相関で最適解が変わる。',
+			},
+			{
+				cite: '生命保険文化センター『2024 年度 生活保障に関する調査』',
+				note: '日本の生命保険加入率、保険料、保険金額の公式統計。世帯加入率 89.8%、年平均払込 37.1 万円、平均死亡保険金額 2,027 万円。',
+			},
+			{
+				cite: '厚生労働省『第 23 回 完全生命表』',
+				note: '日本人の年齢別死亡率データ。生命保険の期待値計算の基礎。30 歳男性の年間死亡率は約 0.06%。',
+			},
+		],
+	},
 ] as L6Entry[]).sort((a, b) => a.episode - b.episode);
 ---
 
