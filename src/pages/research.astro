@@ -623,6 +623,48 @@ const entries: L6Entry[] = ([
 			},
 		],
 	},
+	{
+		episode: 16,
+		slug: 'mortgage-prepay-vs-invest',
+		topic: '住宅ローン繰上返済 vs 投資・Life-cycle ポートフォリオ選択',
+		heading: '住宅・ローン・投資のポートフォリオ経済学',
+		intro:
+			'1954 Modigliani のライフサイクル仮説から、2005 Cocco-Gomes-Maenhout の住宅込みポートフォリオ選択、2010 Bergstresser-Beshears の Mortgage Prepayment Puzzle、2007 Amromin-Huang-Sialm の税制優遇口座 vs 繰上返済、まで。NISA・住宅ローン控除・団信を踏まえた「300 万円の最適配分」を学術文献で裏付け。',
+		refs: [
+			{
+				cite: 'Modigliani & Brumberg (1954) "Utility Analysis and the Consumption Function" (Post Keynesian Economics)',
+				note: 'ライフサイクル仮説の原典。若い時に借り、中年で貯め、老後に取り崩す消費平滑化モデル。1985 年ノーベル経済学賞の主要業績。',
+			},
+			{
+				cite: 'Cocco, Gomes & Maenhout (2005) "Consumption and Portfolio Choice over the Life Cycle" (RFS)',
+				note: '住宅・ローン・株式・労働所得を同時に組み込んだライフサイクル・ポートフォリオ選択モデル。若年期の株式比率を高く、中年以降債券比率を上げる life-cycle fund の理論的根拠。',
+			},
+			{
+				cite: 'Campbell & Cocco (2003) "Household Risk Management and Optimal Mortgage Choice" (QJE)',
+				note: '変動金利 vs 固定金利ローンの最適選択。借り手にとって長期固定ローンはインフレヘッジとして機能することを示す。',
+			},
+			{
+				cite: 'Amromin, Huang & Sialm (2007) "The Tradeoff Between Mortgage Prepayments and Tax-Deferred Retirement Savings" (JPubE)',
+				note: '米国 401(k) を使わずに住宅ローン繰上返済する世帯の多くが年数百〜数千ドルを失っていることを実証。NISA の観点でも同構造の含意。',
+			},
+			{
+				cite: 'Bergstresser & Beshears (2010) "Who Selected Adjustable-Rate Mortgages? Evidence from the 1989-2007 Surveys of Consumer Finances" (HBS WP)',
+				note: '米国で低金利ローンがあるのに繰上返済する家計行動を分析。流動性制約・金融リテラシー・損失回避・心理的満足感が要因。Mortgage prepayment puzzle。',
+			},
+			{
+				cite: 'Fischer (1975) "The Demand for Index Bonds" (JPE)',
+				note: 'インフレ連動債・名目債・実質債の最適保有を論じた古典。長期固定ローンの借り手がインフレで実質返済負担が減る構造を理論化。',
+			},
+			{
+				cite: '住宅金融支援機構『2024 年度 住宅ローン利用者の実態調査』',
+				note: '日本の住宅ローン利用者のうち変動金利選択が 7 割超。固定金利選択率、繰上返済実施率、残債状況の公式統計。',
+			},
+			{
+				cite: '国税庁『住宅借入金等特別控除』制度解説',
+				note: '2024 年以降の住宅ローン控除：年末残高の 0.7% を 13 年間、所得税・住民税から控除。NISA と組み合わせた最適戦略の制度的基礎。',
+			},
+		],
+	},
 ] as L6Entry[]).sort((a, b) => a.episode - b.episode);
 ---
 
